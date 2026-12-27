@@ -186,9 +186,9 @@ legacy:
 ```
 modern:
   asset index.html 584 bytes [emitted] [minimized] (auxiliary name: page)
-  asset app.modern.js 90 bytes [emitted] [javascript module] [minimized] (name: src-index-0)
+  asset app.modern.js 80 bytes [emitted] [javascript module] [minimized] (name: src-index-0)
   Entrypoint page (584 bytes) = 1 auxiliary asset
-  Entrypoint src-index-0 90 bytes = app.modern.js
+  Entrypoint src-index-0 80 bytes = app.modern.js
   chunk (runtime: src-index-0) app.modern.js (src-index-0) 300 bytes [entry] [rendered]
     > ./app.js src-index-0
     ./src/app.js 300 bytes [built] [code generated]
@@ -203,7 +203,7 @@ modern:
   modern (webpack X.X.X) compiled successfully
 
 legacy:
-  asset app.legacy.js 100 bytes [emitted] [minimized] (name: app)
+  asset app.legacy.js 80 bytes [emitted] [minimized] (name: app)
   chunk (runtime: app) app.legacy.js (app) 300 bytes [entry] [rendered]
     > ./src/app.js app
     ./src/app.js 300 bytes [built] [code generated]

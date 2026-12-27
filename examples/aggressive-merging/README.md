@@ -124,9 +124,9 @@ webpack X.X.X compiled successfully
 ## Production mode
 
 ```
-asset pageC.bundle.js 1.66 KiB [emitted] [minimized] (name: pageC)
-asset pageA.bundle.js 1.65 KiB [emitted] [minimized] (name: pageA)
-asset pageB.bundle.js 1.65 KiB [emitted] [minimized] (name: pageB)
+asset pageC.bundle.js 1.68 KiB [emitted] [minimized] (name: pageC)
+asset pageA.bundle.js 1.67 KiB [emitted] [minimized] (name: pageA)
+asset pageB.bundle.js 1.67 KiB [emitted] [minimized] (name: pageB)
 asset 531.chunk.js 183 bytes [emitted] [minimized]
 asset 78.chunk.js 133 bytes [emitted] [minimized]
 chunk (runtime: pageC) 78.chunk.js 42 bytes [rendered]
